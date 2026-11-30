@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-11-27
+Last Updated: 2026-11-30
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -1605,6 +1605,8 @@ Last Updated: 2026-11-27
 - [grok-build](https://github.com/xai-org/grok-build): grok-build is SpaceXAI's extensible, fullscreen, and mouse-interactive TUI harness for developing and interacting with coding agents.
 - [orca](https://github.com/stablyai/orca): Orca is an Agent Development Environment (ADE) for orchestrating and managing a fleet of parallel coding agents, available on desktop and mobile.
 - [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd): A runtime framework enabling meta-agents to observe, fork, replay, and revert agent executions for supervision, optimization, and training.
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): This template allows users to clone any website quickly using AI coding agents.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): NVIDIA SkillEvaluator is a multi-tier framework for comprehensive evaluation and quality assurance of AI agent skills and plugins, including security and live behavior analysis.
 
 ## AI Projects
 - [haeggee/hot-mess-of-ai](https://github.com/haeggee/hot-mess-of-ai): This repository appears to be a collection or experiment related to artificial intelligence.
@@ -2380,4 +2382,10 @@ Last Updated: 2026-11-27
 ## Reverse Engineering
 - [morluto/rea](https://github.com/morluto/rea): This repository offers a tool that leverages agents to automate the process of reverse engineering applications and native binaries.
 - [morluto/rea](https://github.com/morluto/rea): A tool leveraging agents to aid in the reverse engineering of applications and native binaries.
+
+## Machine Learning / LLM Optimization
+- [lyogavin/airllm](https://github.com/lyogavin/airllm): AirLLM enables efficient inference of large language models (2.8T) on a single 4GB GPU.
+
+## DevOps / Containerization
+- [HQarroum/docker-android](https://github.com/HQarroum/docker-android): This Docker image provides a minimal and customizable environment for running an Android emulator as a service.
 
