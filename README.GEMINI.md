@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-11-30
+Last Updated: 2026-12-02
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -987,6 +987,7 @@ Last Updated: 2026-11-30
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): This tool transforms diverse codebase elements, including documentation and schemas, into a queryable knowledge graph for enhanced understanding and interaction with AI assistants.
 - [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): This tool converts any code into an interactive knowledge graph, enabling users to explore, search, and ask questions about it, leveraging various AI code models.
 - [simoarpe/ziggity](https://github.com/simoarpe/ziggity): Ziggity is an ultra-fast, keyboard-driven terminal user interface for Git, implemented in Zig.
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill): This repository offers a specialized skill created by a former Cursor engineer to transform simple prompts into formally verified, production-ready code.
 
 ## Programming & Libraries
 - [zerocopy](https://github.com/google/zerocopy): A library that enables zero-cost memory manipulation by abstracting unsafe code.
@@ -2388,4 +2389,11 @@ Last Updated: 2026-11-30
 
 ## DevOps / Containerization
 - [HQarroum/docker-android](https://github.com/HQarroum/docker-android): This Docker image provides a minimal and customizable environment for running an Android emulator as a service.
+
+## Artificial Intelligence & Agents
+- [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame provides an open-source framework for agentic coding specifically tailored for game development.
+
+## Systems & Infrastructure
+- [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS): Droidspaces-OSS is a lightweight, LXC-like container runtime that allows users to run full Linux distributions natively on Android and Linux with zero performance penalty.
+- [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry): BKN Foundry serves as the ontology back-end foundation for OpenBKN, transforming business semantics into robust runtime services encompassing data, logic, security governance, and observability.
 
