@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-02
+Last Updated: 2026-12-03
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -2392,6 +2392,8 @@ Last Updated: 2026-12-02
 
 ## Artificial Intelligence & Agents
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame provides an open-source framework for agentic coding specifically tailored for game development.
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill): This repository provides an AI-powered skill developed by a former Cursor engineer to transform prompts into formally verified, production-ready code.
+- [leigest519/OpenGame](https://github.com/leigest519/OpenGame): This project focuses on open-source agentic coding specifically designed for game development.
 
 ## Systems & Infrastructure
 - [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS): Droidspaces-OSS is a lightweight, LXC-like container runtime that allows users to run full Linux distributions natively on Android and Linux with zero performance penalty.
