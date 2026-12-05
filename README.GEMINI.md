@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-03
+Last Updated: 2026-12-05
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -2398,4 +2398,7 @@ Last Updated: 2026-12-03
 ## Systems & Infrastructure
 - [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS): Droidspaces-OSS is a lightweight, LXC-like container runtime that allows users to run full Linux distributions natively on Android and Linux with zero performance penalty.
 - [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry): BKN Foundry serves as the ontology back-end foundation for OpenBKN, transforming business semantics into robust runtime services encompassing data, logic, security governance, and observability.
+
+## 3D Graphics & Automation
+- [arjun988/blender-skills](https://github.com/arjun988/blender-skills): This repository provides an MCP-powered collection of specialist Blender skills designed to automate 3D production pipelines from blockout to engine export using AI assistants.
 
