@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-05
+Last Updated: 2026-12-12
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -2401,4 +2401,7 @@ Last Updated: 2026-12-05
 
 ## 3D Graphics & Automation
 - [arjun988/blender-skills](https://github.com/arjun988/blender-skills): This repository provides an MCP-powered collection of specialist Blender skills designed to automate 3D production pipelines from blockout to engine export using AI assistants.
+
+## Security & Access Control
+- [casvisor/casvisor](https://github.com/casvisor/casvisor): An open-source bastion host and jump server providing web-based access, session recording, audit logs, and SSO for protocols like SSH, RDP, VNC, and Telnet.
 
