@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-12
+Last Updated: 2026-12-13
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -1492,6 +1492,7 @@ Last Updated: 2026-12-12
 - [actions/dependency-review-action](https://github.com/actions/dependency-review-action): A GitHub Action that identifies vulnerable dependencies and invalid licenses within pull requests.
 - [github/advisory-database](https://github.com/github/advisory-database): A comprehensive security vulnerability database covering CVEs and GitHub-originated advisories for open-source software.
 - [slsa-framework/github-actions-demo](https://github.com/slsa-framework/github-actions-demo): A proof-of-concept for generating SLSA provenance within GitHub Actions.
+- [casvisor/casvisor](https://github.com/casvisor/casvisor): An open-source bastion host and jump server providing secure web-based access, session recording, audit logs, and SSO capabilities for protocols like SSH, RDP, VNC, and Telnet.
 
 ## Programming Language Implementations
 - [python/cpython](https://github.com/python/cpython): The official reference implementation of the Python programming language.
