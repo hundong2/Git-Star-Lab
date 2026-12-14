@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-13
+Last Updated: 2026-12-14
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -955,6 +955,7 @@ Last Updated: 2026-12-13
 - [deer-flow](https://github.com/bytedance/deer-flow): A community-driven deep research framework combining language models with tools for web interaction and Python execution.
 - [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks): A collection of extracted system prompts from popular chatbots like ChatGPT, Claude, and Gemini.
 - [BitNet](https://github.com/microsoft/BitNet): The official inference framework developed for 1-bit Large Language Models (LLMs).
+- [chirpz-ai/pandaprobe](https://github.com/chirpz-ai/pandaprobe): Pandaprobe is an open-source agent engineering platform that provides traces, evaluations, and metrics to help developers debug and improve their AI agents.
 
 ## Developer Tools
 - [vscode-csharp-autobuild](https://github.com/rkttu/vscode-csharp-autobuild): Automates building and publishing upstream versions of the VS Code C# extension.
