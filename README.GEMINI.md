@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-14
+Last Updated: 2026-12-15
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -1610,6 +1610,7 @@ Last Updated: 2026-12-14
 - [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd): A runtime framework enabling meta-agents to observe, fork, replay, and revert agent executions for supervision, optimization, and training.
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): This template allows users to clone any website quickly using AI coding agents.
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): NVIDIA SkillEvaluator is a multi-tier framework for comprehensive evaluation and quality assurance of AI agent skills and plugins, including security and live behavior analysis.
+- [chirpz-ai/pandaprobe](https://github.com/chirpz-ai/pandaprobe): This is an open-source agent engineering platform that provides traces, evaluations, and metrics to debug and improve AI agents.
 
 ## AI Projects
 - [haeggee/hot-mess-of-ai](https://github.com/haeggee/hot-mess-of-ai): This repository appears to be a collection or experiment related to artificial intelligence.
