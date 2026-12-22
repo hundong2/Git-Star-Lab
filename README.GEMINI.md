@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-15
+Last Updated: 2026-12-22
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -989,6 +989,7 @@ Last Updated: 2026-12-15
 - [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): This tool converts any code into an interactive knowledge graph, enabling users to explore, search, and ask questions about it, leveraging various AI code models.
 - [simoarpe/ziggity](https://github.com/simoarpe/ziggity): Ziggity is an ultra-fast, keyboard-driven terminal user interface for Git, implemented in Zig.
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill): This repository offers a specialized skill created by a former Cursor engineer to transform simple prompts into formally verified, production-ready code.
+- [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg): Spanner Code Graph empowers coding agents with enterprise codebase context.
 
 ## Programming & Libraries
 - [zerocopy](https://github.com/google/zerocopy): A library that enables zero-cost memory manipulation by abstracting unsafe code.
