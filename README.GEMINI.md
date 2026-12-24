@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-22
+Last Updated: 2026-12-24
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -192,6 +192,7 @@ Last Updated: 2026-12-22
 - [quamotion/madb](https://github.com/quamotion/madb): A .NET library for communicating with Android devices, implementing the adb protocol.
 - [software-mansion/react-native-reanimated](https://github.com/software-mansion/react-native-reanimated): A powerful, reimplemented animation library for React Native applications, offering enhanced performance and flexibility.
 - [software-mansion/react-native-reanimated](https://github.com/software-mansion/react-native-reanimated): A powerful re-implementation of React Native's Animated library, providing enhanced performance and more expressive ways to create animations.
+- [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway): This repository provides an Android application and API solution for sending and receiving SMS messages either directly on a device or through a cloud server.
 
 ## Programming Languages
 - [GlyphLang/GlyphLang](https://github.com/GlyphLang/GlyphLang): An AI-optimized programming language designed for efficient development.
@@ -281,6 +282,7 @@ Last Updated: 2026-12-22
 - [Yeachan-Heo/oh-my-codex-website](https://github.com/Yeachan-Heo/oh-my-codex-website): This repository hosts the GitHub Pages website for "oh-my-codex," a tool for multi-agent orchestration of the OpenAI Codex CLI.
 - [JinoPay/Seoro](https://github.com/JinoPay/Seoro): A web application built with Next.js and React, likely serving as a platform or service.
 - [xyflow/xyflow](https://github.com/xyflow/xyflow): This repository provides React Flow and Svelte Flow, open-source libraries for building customizable node-based user interfaces for the web.
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md): This repository offers a curated collection of brand design system files intended to help coding agents generate matching user interfaces.
 
 ## Workflow & Automation
 - [AppiumTestDistribution/appium-device-farm](https://github.com/AppiumTestDistribution/appium-device-farm): An Appium 2.0 plugin that manages and creates driver sessions on available mobile devices for testing.
