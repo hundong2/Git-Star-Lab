@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-24
+Last Updated: 2026-12-25
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -283,6 +283,7 @@ Last Updated: 2026-12-24
 - [JinoPay/Seoro](https://github.com/JinoPay/Seoro): A web application built with Next.js and React, likely serving as a platform or service.
 - [xyflow/xyflow](https://github.com/xyflow/xyflow): This repository provides React Flow and Svelte Flow, open-source libraries for building customizable node-based user interfaces for the web.
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md): This repository offers a curated collection of brand design system files intended to help coding agents generate matching user interfaces.
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md): This repository provides a curated collection of design system documentation files that enable coding agents to automatically generate matching user interfaces.
 
 ## Workflow & Automation
 - [AppiumTestDistribution/appium-device-farm](https://github.com/AppiumTestDistribution/appium-device-farm): An Appium 2.0 plugin that manages and creates driver sessions on available mobile devices for testing.
@@ -2410,4 +2411,7 @@ Last Updated: 2026-12-24
 
 ## Security & Access Control
 - [casvisor/casvisor](https://github.com/casvisor/casvisor): An open-source bastion host and jump server providing web-based access, session recording, audit logs, and SSO for protocols like SSH, RDP, VNC, and Telnet.
+
+## Mobile & IoT
+- [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway): This application transforms an Android device into an SMS gateway, allowing users to send and receive text messages programmatically via an API or cloud server.
 
