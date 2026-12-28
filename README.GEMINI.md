@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-25
+Last Updated: 2026-12-28
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -1683,6 +1683,8 @@ Last Updated: 2026-12-25
 - [torch_tpu](https://github.com/google-pytorch/torch_tpu): This repository provides the integration layer for running PyTorch models on Google's Tensor Processing Units (TPUs) for accelerated deep learning.
 - [torch_tpu](https://github.com/google-pytorch/torch_tpu): Provides PyTorch support for Google's Tensor Processing Units (TPUs), enabling accelerated deep learning model training.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): Minimind provides a guide and resources to train your own 64M Large Language Model from scratch in just two hours.
+- [lucialuka/DroneLab](https://github.com/lucialuka/DroneLab): This repository provides an open-source 3D physics simulation and reinforcement learning platform designed to train autonomous drones with low-latency local AI.
+- [epoch-research/Compute-Trends](https://github.com/epoch-research/Compute-Trends): This repository contains supplementary materials and data for the research paper exploring compute trends across three distinct eras of machine learning.
 
 ## Software Architecture
 - [wikibook/clean-architecture-guide](https://github.com/wikibook/clean-architecture-guide): This repository contains example code accompanying the Korean "Clean Architecture Core Guide" book.
