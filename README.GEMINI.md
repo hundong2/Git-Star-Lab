@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -1685,6 +1685,8 @@ Last Updated: 2026-12-28
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): Minimind provides a guide and resources to train your own 64M Large Language Model from scratch in just two hours.
 - [lucialuka/DroneLab](https://github.com/lucialuka/DroneLab): This repository provides an open-source 3D physics simulation and reinforcement learning platform designed to train autonomous drones with low-latency local AI.
 - [epoch-research/Compute-Trends](https://github.com/epoch-research/Compute-Trends): This repository contains supplementary materials and data for the research paper exploring compute trends across three distinct eras of machine learning.
+- [LibreYOLO/libreyolo26](https://github.com/LibreYOLO/libreyolo26): LibreYOLO26 is a versatile Apache-2.0 YOLO family framework designed for object detection, segmentation, pose estimation, oriented bounding boxes, and classification.
+- [lucialuka/DroneLab](https://github.com/lucialuka/DroneLab): DroneLab is an open-source 3D physics simulation and online Reinforcement Learning platform built for training autonomous drones with low-latency local AI systems.
 
 ## Software Architecture
 - [wikibook/clean-architecture-guide](https://github.com/wikibook/clean-architecture-guide): This repository contains example code accompanying the Korean "Clean Architecture Core Guide" book.
