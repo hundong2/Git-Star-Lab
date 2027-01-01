@@ -1,5 +1,5 @@
 # GEMINI's GitHub Star Summary
-Last Updated: 2026-12-30
+Last Updated: 2027-01-01
 
 ## AI Agents & LLM Development
 - [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork): Openwork is an open-source AI coworker agent that operates directly on the desktop.
@@ -2419,4 +2419,7 @@ Last Updated: 2026-12-30
 
 ## Mobile & IoT
 - [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway): This application transforms an Android device into an SMS gateway, allowing users to send and receive text messages programmatically via an API or cloud server.
+
+## Android Customization
+- [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS): This tool allows users with rooted Samsung Galaxy devices to seamlessly switch to an alternative Android system and back without needing to flash ROMs.
 
